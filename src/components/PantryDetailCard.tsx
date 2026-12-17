@@ -1,6 +1,8 @@
+import { useState } from "react";
 import { requirementLines, toTelHref, isHttpUrl } from "../format/contact";
 import { formatHoursWindow } from "../format/schedule";
 import type { FoodSource } from "../types/food-source";
+import { PrivateIssueReportForm } from "./PrivateIssueReportForm";
 
 export interface PantryDetailCardProps {
   source: FoodSource;
@@ -20,6 +22,7 @@ function addressLine(source: FoodSource): string | null {
 
 /** Expanded card for the pin the user clicked. */
 export function PantryDetailCard({ source, onClose }: PantryDetailCardProps) {
+  const [reporting, setReporting] = useState(false);
   const phoneHref = source.phone ? toTelHref(source.phone) : null;
   const requirements = requirementLines(source.requirements);
   const appointment =
@@ -76,6 +79,15 @@ export function PantryDetailCard({ source, onClose }: PantryDetailCardProps) {
         </p>
       ) : null}
       <p>Last synced {source.lastSyncedAt}</p>
+      {reporting ? (
+        <PrivateIssueReportForm source={source} onCancel={() => setReporting(false)} />
+      ) : (
+        <p className="report-issue-trigger">
+          <button type="button" onClick={() => setReporting(true)}>
+            Report an issue
+          </button>
+        </p>
+      )}
     </article>
   );
 }

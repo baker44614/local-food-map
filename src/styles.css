@@ -1,0 +1,61 @@
+.report-issue-trigger {
+  margin: 0.75rem 0 0;
+}
+
+.report-issue-trigger button {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #555;
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+}
+
+.private-issue-report {
+  margin-top: 0.75rem;
+  max-width: 36rem;
+}
+
+.private-issue-report .reassurance {
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+}
+
+.private-issue-report label {
+  display: block;
+  margin: 0.75rem 0 0.25rem;
+}
+
+.private-issue-report .optional {
+  color: #555;
+  font-weight: normal;
+}
+
+.private-issue-report .optional-note {
+  margin: 0.25rem 0 0;
+  color: #555;
+  font-size: 0.85rem;
+}
+
+.private-issue-report select,
+.private-issue-report textarea,
+.private-issue-report input[type="text"] {
+  display: block;
+  width: 100%;
+  max-width: 36rem;
+  margin-top: 0.25rem;
+  box-sizing: border-box;
+}
+
+.private-issue-report .actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.private-issue-report .error {
+  color: #8a1f11;
+}
