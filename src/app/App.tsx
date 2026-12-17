@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   AlertRadiusControl,
   CountyPicker,
@@ -7,21 +7,36 @@ import {
 } from "../components";
 import { ALERT_RADIUS_DEFAULT_MILES } from "../config/alert-radius";
 import { getActiveCounties, getCounty } from "../config/counties";
+import { loadStoredFoodSources } from "../store/snapshot-file";
 import type { FoodSource } from "../types/food-source";
 
 /**
  * Wires the four launch controls together.
- * The source list stays empty until a sync store is connected. No sample sites are bundled.
+ * Pins come from the JSON snapshot written by `npm run sync`.
  */
-const LOADED_SOURCES: readonly FoodSource[] = [];
-
 export function App() {
   const counties = getActiveCounties();
   const [countyId, setCountyId] = useState(counties[0]?.id ?? "");
   const [radiusMiles, setRadiusMiles] = useState(ALERT_RADIUS_DEFAULT_MILES);
   const [selectedSourceId, setSelectedSourceId] = useState<string | null>(null);
+  const [sources, setSources] = useState<readonly FoodSource[]>([]);
+  const [loadError, setLoadError] = useState<string | null>(null);
   const county = getCounty(countyId);
-  const selected = LOADED_SOURCES.find((source) => source.id === selectedSourceId) ?? null;
+  const selected = sources.find((source) => source.id === selectedSourceId) ?? null;
+
+  useEffect(() => {
+    let cancelled = false;
+    loadStoredFoodSources()
+      .then((loaded) => {
+        if (!cancelled) setSources(loaded);
+      })
+      .catch(() => {
+        if (!cancelled) setLoadError("The saved food source snapshot could not be loaded.");
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   return (
     <main>
@@ -35,10 +50,11 @@ export function App() {
         }}
       />
       <AlertRadiusControl miles={radiusMiles} onChange={setRadiusMiles} />
+      {loadError ? <p>{loadError}</p> : null}
       {county ? (
         <FoodMap
           county={county}
-          sources={LOADED_SOURCES}
+          sources={sources}
           radiusMiles={radiusMiles}
           origin={null}
           selectedSourceId={selectedSourceId}

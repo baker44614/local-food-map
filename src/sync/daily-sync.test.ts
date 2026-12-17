@@ -54,12 +54,18 @@ function fixture(overrides: Partial<FoodSource> = {}): FoodSource {
   };
 }
 
+const LIVE_SOURCE_IDS = new Set(["feeding-america", "starkfresh", "street-food-finder"]);
+
 describe("runDailySync", () => {
-  it("does not write snapshots while the launch adapters are unimplemented", async () => {
+  it("does not write snapshots for adapters that are still stubs", async () => {
     const store = memoryStore();
+    const counties = getActiveCounties().map((county) => ({
+      ...county,
+      sourceIds: county.sourceIds.filter((sourceId) => !LIVE_SOURCE_IDS.has(sourceId)),
+    }));
     const result = await runDailySync({
-      counties: getActiveCounties(),
-      adapters: SOURCE_ADAPTERS,
+      counties,
+      adapters: SOURCE_ADAPTERS.filter((adapter) => !LIVE_SOURCE_IDS.has(adapter.id)),
       store,
       env: {},
       now: new Date("2026-12-17T12:00:00.000Z"),

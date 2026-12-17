@@ -10,7 +10,8 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test src/config/*.test.ts src/format/*.test.ts src/geo/*.test.ts src/sources/*.test.ts src/sync/*.test.ts"
+    "test": "node --import tsx --test src/config/*.test.ts src/format/*.test.ts src/geo/*.test.ts src/sources/*.test.ts src/store/*.test.ts src/sync/*.test.ts",
+    "sync": "tsx src/sync/run-sync.ts"
   },
   "repository": {
     "type": "git",

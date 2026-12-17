@@ -25,6 +25,8 @@ export { formatHoursWindow } from "./format/schedule";
 export { SOURCE_ADAPTERS, getAdapter } from "./sources/registry";
 export { AdapterNotImplementedError, defineSource, type SourceAdapter, type SyncContext } from "./sources/adapter";
 export type { FoodSourceSnapshot, FoodSourceStore } from "./store/food-source-store";
+export { JsonFoodSourceStore } from "./store/json-food-source-store";
+export { foodSourcesFromSnapshotDocument, loadStoredFoodSources, type SnapshotDocument } from "./store/snapshot-file";
 export { runDailySync, type CountySyncResult, type DailySyncInput, type SourceSyncResult, type SyncRunResult } from "./sync/daily-sync";
 export {
   DATA_SOURCE_IDS,
