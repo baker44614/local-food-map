@@ -1,0 +1,32 @@
+{
+  "name": "local-food-map",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Interactive daily-updated map of food pantries, food banks, and street carts in Stark and Summit County, Ohio.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test src/config/*.test.ts src/format/*.test.ts src/geo/*.test.ts src/sources/*.test.ts src/sync/*.test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baker44614/local-food-map"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}
