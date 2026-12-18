@@ -43,3 +43,20 @@ export {
   type MappedFoodSourceKind,
   type PostalAddress,
 } from "./types/food-source";
+export {
+  AUTHORITY_ROUTES,
+  ISSUE_CATEGORIES,
+  ISSUE_CATEGORY_LABELS,
+  PRIVATE_REPORT_REASSURANCE,
+  createSmtpFeedbackTransport,
+  handlePrivateFeedbackRequest,
+  resolveFeedbackAuthority,
+  resolveRecipientAddress,
+  validatePrivateIssueReport,
+  type FeedbackAuthority,
+  type FeedbackDeliveryTransport,
+  type IssueCategory,
+  type PrivateFeedbackPayload,
+  type PrivateIssueReport,
+  type PrivateIssueReportInput,
+} from "./feedback";

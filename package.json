@@ -10,13 +10,14 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test src/config/*.test.ts src/format/*.test.ts src/geo/*.test.ts src/sources/*.test.ts src/sync/*.test.ts"
+    "test": "node --import tsx --test src/config/*.test.ts src/format/*.test.ts src/geo/*.test.ts src/sources/*.test.ts src/sync/*.test.ts src/feedback/*.test.ts src/components/*.test.tsx"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/baker44614/local-food-map"
   },
   "dependencies": {
+    "nodemailer": "^10.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
