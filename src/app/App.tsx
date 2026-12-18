@@ -7,16 +7,16 @@ import {
 } from "../components";
 import { ALERT_RADIUS_DEFAULT_MILES } from "../config/alert-radius";
 import { getActiveCounties, getCounty } from "../config/counties";
+import { loadStoredFoodSources } from "../store/snapshot-file";
 import type { FoodSource } from "../types/food-source";
 
 /**
  * Wires the launch controls together.
- * The source list stays empty until a sync store is connected. No sample sites are bundled.
+ * Pins come from the JSON snapshot written by `npm run sync`.
  * `?reportPreview=1` in development loads one labeled preview listing so the private
  * issue form can be opened. Production builds leave that branch out.
+ * The preview listing is not a published food source.
  */
-const LOADED_SOURCES: readonly FoodSource[] = [];
-
 function reportPreviewRequested(): boolean {
   return (
     import.meta.env.DEV &&
@@ -31,17 +31,32 @@ export function App() {
   const [countyId, setCountyId] = useState(counties[0]?.id ?? "");
   const [radiusMiles, setRadiusMiles] = useState(ALERT_RADIUS_DEFAULT_MILES);
   const [selectedSourceId, setSelectedSourceId] = useState<string | null>(null);
+  const [storedSources, setStoredSources] = useState<readonly FoodSource[]>([]);
   const [previewSources, setPreviewSources] = useState<readonly FoodSource[]>([]);
+  const [loadError, setLoadError] = useState<string | null>(null);
   const county = getCounty(countyId);
-  const sources = previewRequested ? previewSources : LOADED_SOURCES;
+  const sources = previewRequested ? previewSources : storedSources;
   const selected = sources.find((source) => source.id === selectedSourceId) ?? null;
 
   useEffect(() => {
-    if (!previewRequested) return undefined;
+    if (previewRequested) {
+      let cancelled = false;
+      void import("../dev/report-preview").then((mod) => {
+        if (!cancelled) setPreviewSources([mod.REPORT_PREVIEW_SOURCE]);
+      });
+      return () => {
+        cancelled = true;
+      };
+    }
+
     let cancelled = false;
-    void import("../dev/report-preview").then((mod) => {
-      if (!cancelled) setPreviewSources([mod.REPORT_PREVIEW_SOURCE]);
-    });
+    loadStoredFoodSources()
+      .then((loaded) => {
+        if (!cancelled) setStoredSources(loaded);
+      })
+      .catch(() => {
+        if (!cancelled) setLoadError("The saved food source snapshot could not be loaded.");
+      });
     return () => {
       cancelled = true;
     };
@@ -62,6 +77,7 @@ export function App() {
       {previewRequested ? (
         <p>Development preview only. This listing is not a published food source.</p>
       ) : null}
+      {loadError ? <p>{loadError}</p> : null}
       {county ? (
         <FoodMap
           county={county}

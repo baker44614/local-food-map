@@ -1,0 +1,814 @@
+{
+  "agencies": [
+    {
+      "id": 4562,
+      "loc_num": "957",
+      "address": "730 Duncan St SW",
+      "city": "Massillon",
+      "state": "OH",
+      "zip": "44647",
+      "phone": "330-833-4395",
+      "name": "Boys & Girls Club of Massillon",
+      "nickname": "Boys & Girls Club of Massillon",
+      "latitude": "40.7869941",
+      "longitude": "-81.52645482",
+      "estimated_distance": 2.29,
+      "events": [
+        {
+          "id": 8433,
+          "event_num": "0",
+          "address": "730 Duncan St SW ",
+          "city": "Massillon",
+          "state": "OH",
+          "zip": "44647",
+          "agency_id": 4562,
+          "loc_num": "957",
+          "latitude": "40.7869941",
+          "longitude": "-81.52645482",
+          "name": "Meal",
+          "estimated_distance": 2.29,
+          "exception_note": "",
+          "event_details": "Regular Hours - Tuesdays from 12-1pm",
+          "agency_name": "Boys & Girls Club of Massillon",
+          "agency_phone": "330-833-4395",
+          "event_dates": [
+            {
+              "id": 467153,
+              "event_id": 8433,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "12 PM",
+              "end_time": "1 PM",
+              "date": "2026-12-22"
+            },
+            {
+              "id": 467154,
+              "event_id": 8433,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "12 PM",
+              "end_time": "1 PM",
+              "date": "2026-12-29"
+            },
+            {
+              "id": 484752,
+              "event_id": 8433,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "12 PM",
+              "end_time": "1 PM",
+              "date": "2027-01-05"
+            },
+            {
+              "id": 484753,
+              "event_id": 8433,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "12 PM",
+              "end_time": "1 PM",
+              "date": "2027-01-12"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 25,
+            "service_category_name": "Meal"
+          }
+        }
+      ]
+    },
+    {
+      "id": 411,
+      "loc_num": "P077",
+      "address": "1081 W Main St",
+      "city": "Ravenna",
+      "state": "OH",
+      "zip": "44266",
+      "phone": "330-297-5454",
+      "name": "Christian Cupboard/Center of Hope",
+      "nickname": "Center of Hope",
+      "latitude": "41.1584564",
+      "longitude": "-81.2603656",
+      "estimated_distance": 1.15,
+      "events": [
+        {
+          "id": 575,
+          "event_num": "0",
+          "address": "1081 W Main St ",
+          "city": "Ravenna",
+          "state": "OH",
+          "zip": "44266",
+          "agency_id": 411,
+          "loc_num": "P077",
+          "latitude": "41.1582842",
+          "longitude": "-81.2629868",
+          "name": "Pantry",
+          "estimated_distance": 1.29,
+          "exception_note": "",
+          "event_details": "Appointment Required for pantry. Call for any day or book online Monday & Wednesday | Ravenna residents only | Regular Hours - Monday through Friday from 9-3pm (M-Th: Closed 11-12:45pm)",
+          "agency_name": "Christian Cupboard/Center of Hope",
+          "agency_phone": "330-297-5454",
+          "event_dates": [
+            {
+              "id": 466287,
+              "event_id": 575,
+              "event_num": "0",
+              "capacity": 6,
+              "accept_walkin": 1,
+              "accept_reservations": 1,
+              "accept_interest": 0,
+              "start_time": "10 AM",
+              "end_time": "11:30 AM",
+              "date": "2026-12-21"
+            },
+            {
+              "id": 466323,
+              "event_id": 575,
+              "event_num": "0",
+              "capacity": 7,
+              "accept_walkin": 1,
+              "accept_reservations": 1,
+              "accept_interest": 0,
+              "start_time": "12:45 PM",
+              "end_time": "2:30 PM",
+              "date": "2026-12-21"
+            },
+            {
+              "id": 466296,
+              "event_id": 575,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "9 AM",
+              "end_time": "3 PM",
+              "date": "2026-12-22"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 10,
+            "service_category_name": "Choice Pantry"
+          }
+        },
+        {
+          "id": 8464,
+          "event_num": "0",
+          "address": "1081 W Main St ",
+          "city": "Ravenna",
+          "state": "OH",
+          "zip": "44266",
+          "agency_id": 411,
+          "loc_num": "P077",
+          "latitude": "41.1582842",
+          "longitude": "-81.2629868",
+          "name": "Meal",
+          "estimated_distance": 1.29,
+          "exception_note": "",
+          "event_details": "Regular Hours - Monday through Friday from 11:30-12:30pm and on Sundays from 2-2:30pm | Sunday's meal operates as a drive-thru. | Appointment required",
+          "agency_name": "Christian Cupboard/Center of Hope",
+          "agency_phone": "330-297-5454",
+          "event_dates": [
+            {
+              "id": 466937,
+              "event_id": 8464,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "11:30 AM",
+              "end_time": "12:30 PM",
+              "date": "2026-12-18"
+            },
+            {
+              "id": 466953,
+              "event_id": 8464,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "2 PM",
+              "end_time": "2:30 PM",
+              "date": "2026-12-20"
+            },
+            {
+              "id": 466938,
+              "event_id": 8464,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "11:30 AM",
+              "end_time": "12:30 PM",
+              "date": "2026-12-21"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 25,
+            "service_category_name": "Meal"
+          }
+        }
+      ]
+    },
+    {
+      "id": 590,
+      "loc_num": "P328",
+      "address": "6900 Market Ave N",
+      "city": "Canton",
+      "state": "OH",
+      "zip": "44721",
+      "phone": "330-456-2600 X2170",
+      "name": "First Christian Church - Canton",
+      "nickname": "First Christian Church",
+      "latitude": "40.8823258",
+      "longitude": "-81.3634159",
+      "estimated_distance": 8.62,
+      "events": [
+        {
+          "id": 789,
+          "event_num": "0",
+          "address": "6852 Market Ave N Behind Church",
+          "city": "Canton",
+          "state": "OH",
+          "zip": "44721",
+          "agency_id": 590,
+          "loc_num": "P328",
+          "latitude": "40.882563",
+          "longitude": "-81.346759",
+          "name": "Pantry",
+          "estimated_distance": 9.37,
+          "exception_note": "",
+          "event_details": "Regular Hours - 3rd Friday from 10:00am-12:00pm | Call agency for emergency food needs. | Pantry located behind church.",
+          "agency_name": "First Christian Church - Canton",
+          "agency_phone": "330-456-2600 X2170",
+          "event_dates": [
+            {
+              "id": 465705,
+              "event_id": 789,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "10 AM",
+              "end_time": "12 PM",
+              "date": "2026-12-18"
+            },
+            {
+              "id": 484069,
+              "event_id": 789,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "10 AM",
+              "end_time": "12 PM",
+              "date": "2027-01-15"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 15,
+            "service_category_name": "Prepack Pantry"
+          }
+        },
+        {
+          "id": 9918,
+          "event_num": "0",
+          "address": "2521 12th St. NW ",
+          "city": "CANTON",
+          "state": "OH",
+          "zip": "44708",
+          "agency_id": 590,
+          "loc_num": "P328",
+          "latitude": "40.8103108",
+          "longitude": "-81.4024382",
+          "name": "Pantry",
+          "estimated_distance": 5.09,
+          "exception_note": "",
+          "event_details": "Regular Hours - 2nd Thursday from 5:00pm-7:00pm | Call church for emergency food needs. | Drive-through distribution, temporarily held at Westbrook Park Church.",
+          "agency_name": "First Christian Church - Canton",
+          "agency_phone": "330-456-2600 X2170",
+          "event_dates": [
+            {
+              "id": 486282,
+              "event_id": 9918,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "5 PM",
+              "end_time": "7 PM",
+              "date": "2027-01-14"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 15,
+            "service_category_name": "Prepack Pantry"
+          }
+        }
+      ]
+    },
+    {
+      "id": 979,
+      "loc_num": "P008",
+      "address": "1453 GOODYEAR BLVD",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44305",
+      "phone": "330-733-1453",
+      "name": "Good Neighbors",
+      "nickname": "Good Neighbors Food Center",
+      "latitude": "41.07033167",
+      "longitude": "-81.47102641",
+      "estimated_distance": 8.44,
+      "events": [
+        {
+          "id": 1433,
+          "event_num": "0",
+          "address": "1456 Bingham Path ",
+          "city": "Akron",
+          "state": "OH",
+          "zip": "44305",
+          "agency_id": 979,
+          "loc_num": "P008",
+          "latitude": "41.0710811",
+          "longitude": "-81.4707596",
+          "name": "Pantry",
+          "estimated_distance": 8.48,
+          "exception_note": "",
+          "event_details": "Regular Hours - Monday thru Thursday from 12-2:30 pm | Use the red \u201cBook Now\u201d button to schedule an appointment (optional) | Pantry operates first come first serve | Clients may visit once every 30 days.",
+          "agency_name": "Good Neighbors",
+          "agency_phone": "330-733-1453",
+          "event_dates": [
+            {
+              "id": 475619,
+              "event_id": 1433,
+              "event_num": "0",
+              "capacity": 75,
+              "accept_walkin": 0,
+              "accept_reservations": 0,
+              "accept_interest": 1,
+              "start_time": "12 PM",
+              "end_time": "2:30 PM",
+              "date": "2026-12-21"
+            },
+            {
+              "id": 475637,
+              "event_id": 1433,
+              "event_num": "0",
+              "capacity": 75,
+              "accept_walkin": 0,
+              "accept_reservations": 0,
+              "accept_interest": 1,
+              "start_time": "12 PM",
+              "end_time": "2:30 PM",
+              "date": "2026-12-22"
+            },
+            {
+              "id": 475628,
+              "event_id": 1433,
+              "event_num": "0",
+              "capacity": 75,
+              "accept_walkin": 0,
+              "accept_reservations": 0,
+              "accept_interest": 1,
+              "start_time": "12 PM",
+              "end_time": "2:30 PM",
+              "date": "2026-12-23"
+            },
+            {
+              "id": 475609,
+              "event_id": 1433,
+              "event_num": "0",
+              "capacity": 75,
+              "accept_walkin": 0,
+              "accept_reservations": 0,
+              "accept_interest": 1,
+              "start_time": "12 PM",
+              "end_time": "2:30 PM",
+              "date": "2026-12-24"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 15,
+            "service_category_name": "Prepack Pantry"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4116,
+      "loc_num": "ACRFB5",
+      "address": "1365 Cherry Ave NE",
+      "city": "Canton",
+      "state": "OH",
+      "zip": "44714",
+      "phone": "330-535-6900",
+      "name": "Keith D Monda Family Food Pantry",
+      "nickname": "ACRFB Stark Pantry",
+      "latitude": "40.81154898",
+      "longitude": "-81.3685029",
+      "estimated_distance": 6.87,
+      "events": [
+        {
+          "id": 7333,
+          "event_num": "0",
+          "address": "1365 Cherry Ave NE ",
+          "city": "Canton",
+          "state": "OH",
+          "zip": "44714",
+          "agency_id": 4116,
+          "loc_num": "ACRFB5",
+          "latitude": "40.81154898",
+          "longitude": "-81.3685029",
+          "name": "Pantry",
+          "estimated_distance": 6.87,
+          "exception_note": "",
+          "event_details": "Regular Hours - Mondays, Wednesdays, and Fridays 9am-1pm | Bus line 158. Bus stop \"Akron Canton Food Bank\" or \"14th St and Walnut Ave NE\".",
+          "agency_name": "Keith D Monda Family Food Pantry",
+          "agency_phone": "330-535-6900",
+          "event_dates": [
+            {
+              "id": 464971,
+              "event_id": 7333,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "9 AM",
+              "end_time": "1 PM",
+              "date": "2026-12-18"
+            },
+            {
+              "id": 464963,
+              "event_id": 7333,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "9 AM",
+              "end_time": "1 PM",
+              "date": "2026-12-21"
+            },
+            {
+              "id": 464953,
+              "event_id": 7333,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "9 AM",
+              "end_time": "1 PM",
+              "date": "2026-12-23"
+            },
+            {
+              "id": 464964,
+              "event_id": 7333,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "9 AM",
+              "end_time": "1 PM",
+              "date": "2026-12-28"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 10,
+            "service_category_name": "Choice Pantry"
+          }
+        }
+      ]
+    },
+    {
+      "id": 285,
+      "loc_num": "1088",
+      "address": "13155 Market Ave N",
+      "city": "Hartville",
+      "state": "OH",
+      "zip": "44632",
+      "phone": "330-877-1845",
+      "name": "Lake Township FISH",
+      "nickname": "FISH",
+      "latitude": "40.96822058",
+      "longitude": "-81.3484623",
+      "estimated_distance": 13.4,
+      "events": [
+        {
+          "id": 402,
+          "event_num": "0",
+          "address": "13155 Market Ave N ",
+          "city": "Hartville",
+          "state": "OH",
+          "zip": "44632",
+          "agency_id": 285,
+          "loc_num": "1088",
+          "latitude": "40.96822058",
+          "longitude": "-81.3484623",
+          "name": "Pantry",
+          "estimated_distance": 13.4,
+          "exception_note": "",
+          "event_details": "Regular Hours - Tuesdays from 10-11am and Thursdays from 6-7pm | Enter through south gate entrance at 1117 Sunnyside St. Hartville, OH 44632 | First time visitors must bring photo ID and a utility bill",
+          "agency_name": "Lake Township FISH",
+          "agency_phone": "330-877-1845",
+          "event_dates": [
+            {
+              "id": 465764,
+              "event_id": 402,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "6 PM",
+              "end_time": "7 PM",
+              "date": "2026-12-17"
+            },
+            {
+              "id": 465757,
+              "event_id": 402,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "10 AM",
+              "end_time": "11 AM",
+              "date": "2026-12-22"
+            },
+            {
+              "id": 465765,
+              "event_id": 402,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "6 PM",
+              "end_time": "7 PM",
+              "date": "2026-12-24"
+            },
+            {
+              "id": 465758,
+              "event_id": 402,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "10 AM",
+              "end_time": "11 AM",
+              "date": "2026-12-29"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 10,
+            "service_category_name": "Choice Pantry"
+          }
+        }
+      ]
+    },
+    {
+      "id": 459,
+      "loc_num": "N003D",
+      "address": "941 Princeton St",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44311",
+      "phone": "330-434-0110",
+      "name": "Open M Direct Distribution",
+      "nickname": "Open M DD",
+      "latitude": "41.0611434",
+      "longitude": "-81.5340395",
+      "estimated_distance": 5.27,
+      "events": [
+        {
+          "id": 630,
+          "event_num": "0",
+          "address": "941 Princeton St ",
+          "city": "Akron",
+          "state": "OH",
+          "zip": "44311",
+          "agency_id": 459,
+          "loc_num": "N003D",
+          "latitude": "41.0611434",
+          "longitude": "-81.5340395",
+          "name": "Pantry",
+          "estimated_distance": 5.27,
+          "exception_note": "",
+          "event_details": "Regular Hours - 3rd Friday from 9-11am | Need photo ID and proof of address | Temporarily drive-thru -- please make sure to clean out trunk | Services the following zip codes: 44203 - 44224 - 44301 - 44307 - 44308 - 44311 - 44320 - 44321",
+          "agency_name": "Open M Direct Distribution",
+          "agency_phone": "330-434-0110",
+          "event_dates": [
+            {
+              "id": 465434,
+              "event_id": 630,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "9 AM",
+              "end_time": "11 AM",
+              "date": "2026-12-18"
+            },
+            {
+              "id": 483941,
+              "event_id": 630,
+              "event_num": "0",
+              "capacity": 100,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 0,
+              "start_time": "9 AM",
+              "end_time": "11 AM",
+              "date": "2027-01-15"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 15,
+            "service_category_name": "Prepack Pantry"
+          }
+        }
+      ]
+    },
+    {
+      "id": 632,
+      "loc_num": "B001",
+      "address": "190 S Maple St",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44302",
+      "phone": "330-762-8481",
+      "name": "The Salvation Army (Akron)",
+      "nickname": "The Salvation Army Akron",
+      "latitude": "41.08618695",
+      "longitude": "-81.52886251",
+      "estimated_distance": 6.62,
+      "events": [
+        {
+          "id": 843,
+          "event_num": "0",
+          "address": "1033 Bellows St ",
+          "city": "Akron",
+          "state": "OH",
+          "zip": "44311",
+          "agency_id": 632,
+          "loc_num": "B001",
+          "latitude": "41.0549887",
+          "longitude": "-81.5193541",
+          "name": "Pantry",
+          "estimated_distance": 5.7,
+          "exception_note": "",
+          "event_details": "Regular Hours - Monday thru Thursday from 11-1pm | Appointment required; self-schedule with the red \"Book Now\" button. For scheduling assistance, please call 330-762-8481 Monday-Friday between 1:00-2:30pm | \nSummit County residents may receive assistance once every 30 days.",
+          "agency_name": "The Salvation Army (Akron)",
+          "agency_phone": "330-762-8481",
+          "event_dates": [
+            {
+              "id": 475380,
+              "event_id": 843,
+              "event_num": "0",
+              "capacity": 20,
+              "accept_walkin": 0,
+              "accept_reservations": 1,
+              "accept_interest": 0,
+              "start_time": "11 AM",
+              "end_time": "12:30 PM",
+              "date": "2026-12-21"
+            },
+            {
+              "id": 475389,
+              "event_id": 843,
+              "event_num": "0",
+              "capacity": 20,
+              "accept_walkin": 0,
+              "accept_reservations": 0,
+              "accept_interest": 1,
+              "start_time": "11 AM",
+              "end_time": "12:30 PM",
+              "date": "2026-12-22"
+            },
+            {
+              "id": 475404,
+              "event_id": 843,
+              "event_num": "0",
+              "capacity": 20,
+              "accept_walkin": 0,
+              "accept_reservations": 0,
+              "accept_interest": 1,
+              "start_time": "11 AM",
+              "end_time": "12:30 PM",
+              "date": "2026-12-23"
+            },
+            {
+              "id": 475397,
+              "event_id": 843,
+              "event_num": "0",
+              "capacity": 20,
+              "accept_walkin": 1,
+              "accept_reservations": 0,
+              "accept_interest": 1,
+              "start_time": "11 AM",
+              "end_time": "12:30 PM",
+              "date": "2026-12-24"
+            }
+          ],
+          "forms": [
+            {
+              "id": 192,
+              "display_age_adult": 18,
+              "display_age_senior": 60
+            }
+          ],
+          "service_category": {
+            "id": 10,
+            "service_category_name": "Choice Pantry"
+          }
+        }
+      ]
+    }
+  ]
+}

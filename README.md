@@ -95,36 +95,36 @@ Outbound mail settings, also unset in the repository:
 
 Set both the username and the password, or neither. The dev server reads these variables from the process environment and from a gitignored `.env` file. It does not invent a host or a recipient.
 
-In development, `http://localhost:5173/?reportPreview=1` opens one labeled preview listing so the form can be tried before a sync store is connected. That listing is not a published food source, and production builds omit it.
+In development, `http://localhost:5173/?reportPreview=1` opens one labeled preview listing so the form can be tried without using a published pantry. That listing is not a published food source, and production builds omit it. Without that query, the map loads `public/data/snapshots.json`.
 
 ## Approved data sources
 
-Each source has an adapter under `src/sources/`. Adapters in this scaffold refuse to return records. They name the feed and, where a future implementation will need a base URL, the environment variable that will hold it. No URL values or credentials are stored in the repo.
+Each source has an adapter under `src/sources/`. The Akron-Canton Regional Foodbank, StarkFresh, and StreetFoodFinder adapters read public pages. The other seven still refuse to return records. No credentials are stored in the repo.
 
 | Source | What it contributes | Counties | Adapter |
 | --- | --- | --- | --- |
 | Ohio 211 Database | Statewide 211 human-services listings, filtered to the county being synced | Stark, Summit | `ohio-211` |
 | United Way 211 (Summit & Medina / Greater Stark County) | Regional 211 records in Open Referral / HSDS shape. Medina rows stay out until Medina is added as a county | Stark, Summit | `united-way-211` |
 | USDA Food Pantry Locator / Food & Nutrition Service directories | Federal pantry and nutrition-site directories | Stark, Summit | `usda-fns` |
-| Feeding America local partner lists | Partners anchored by the Akron-Canton Regional Foodbank (600+ partner pantries and meal sites) | Stark, Summit | `feeding-america` |
+| Feeding America local partner lists | Akron-Canton Regional Foodbank partner pantries from the public finder at [akroncantonfoodbank.org/find-help](https://www.akroncantonfoodbank.org/find-help). That page calls the FreshTrak agencies feed. Meal events in the same feed are not stored. | Stark, Summit | `feeding-america` |
 | Stark County Hunger Task Force | Stark County hunger-relief sites | Stark | `stark-hunger-task-force` |
-| StarkFresh | Stark County local food access programs | Stark | `starkfresh` |
-| StreetFoodFinder | Canton and other Ohio mobile food vendor schedules, with dated stops | Stark, Summit | `street-food-finder` |
+| StarkFresh | Stark County pages on starkfresh.org. The live host is checked on every sync. See the access note below. | Stark | `starkfresh` |
+| StreetFoodFinder | Akron and Canton schedules at streetfoodfinder.com. A stop is stored only when the response publishes coordinates. See the access note below. | Stark, Summit | `street-food-finder` |
 | Stark County Health Department MFSO registry | Licensed mobile food service operations | Stark | `stark-county-health-mfso` |
 | Summit County Public Health MFSO registry | Licensed mobile food service operations | Summit | `summit-county-public-health-mfso` |
 | Ohio Local Food Producers ArcGIS FeatureServer | Producer points, stored as `local_producer` | Stark, Summit | `ohio-local-food-producers` |
 
 Public pages linked from the adapters today: [211](https://www.211.org/), [Open Referral](https://openreferral.org/), [USDA FNS](https://www.fns.usda.gov/), [Feeding America](https://www.feedingamerica.org/), [StreetFoodFinder](https://streetfoodfinder.com/), and [Summit County Public Health](https://www.scph.org/). Other organizations are named on their adapters and still need a pinned public URL when that feed is wired.
 
-Environment variable names, still unset:
+Environment variables. Feeding America and StreetFoodFinder have public default URLs in code. Set a variable only to point that adapter at a different feed:
 
 | Variable | Adapter |
 | --- | --- |
 | `OHIO_211_API_BASE_URL` | Ohio 211 |
 | `UNITED_WAY_211_HSDS_BASE_URL` | United Way 211 HSDS |
 | `USDA_FNS_API_BASE_URL` | USDA FNS |
-| `FEEDING_AMERICA_PARTNER_FEED_URL` | Feeding America partners |
-| `STREET_FOOD_FINDER_BASE_URL` | StreetFoodFinder |
+| `FEEDING_AMERICA_PARTNER_FEED_URL` | Optional override of the Akron-Canton finder. When unset, sync calls `https://pantry-finder-api-prod.freshtrak.com/api/agencies` with the ZIP searches in `src/sources/feeding-america.ts`. |
+| `STREET_FOOD_FINDER_BASE_URL` | Optional override of the StreetFoodFinder origin. When unset, sync uses `https://streetfoodfinder.com`. |
 | `OHIO_LOCAL_FOOD_PRODUCERS_FEATURESERVER_URL` | Ohio Local Food Producers FeatureServer |
 
 ## Daily sync
@@ -142,6 +142,16 @@ For each county passed in:
 7. A fully valid batch, including a legitimate empty list, replaces only that county-and-source snapshot.
 
 The alert radius is not part of the sync. The stored snapshot is the full county extract. The radius filters it on the device.
+
+`npm run sync` runs that pipeline for every county in `src/config/counties.ts` and writes `public/data/snapshots.json`. The dev server reads that file. A source that throws, including a Cloudflare block, is logged as `failed` and does not replace a snapshot. A source that returns an empty list does replace its snapshot.
+
+### Source access notes
+
+**Feeding America / Akron-Canton Regional Foodbank.** The finder on the food bank site requests `https://pantry-finder-api-prod.freshtrak.com/api/agencies?zip_code&distance`. "Book Now" is `https://freshtrak.com/register/event/{dateId}/` and is copied only when that date's `accept_reservations` or `accept_interest` flag is set. Coordinates are the feed's latitude and longitude, kept only when they fall inside the Census county outline. Notes become requirements only when the published text states them. A ZIP code that appears only inside a street address is not stored as a service-area ZIP.
+
+**StarkFresh.** On 2026-12-17, `https://www.starkfresh.org/`, `/grocery-store`, `/grocery-store-1`, `/calendar`, and `/mobile-grocery` answered HTTP 301 to `https://www.emililab.org/about`. `https://starkfresh.org/` answered HTTP 526. Those responses are not StarkFresh food-access pages, so the sync stores no rows. The last Wayback capture of the real grocery page before that takeover (2024-05-09) listed Canton Grocery Store, 321 Cherry Ave NE, Canton, OH 44702, and Alliance Grocery Store, 405 S Linden Ave, Alliance, OH 44601, with no coordinates. StarkFresh announced it would cease operations by 2025-09-01. Those closed stores are not written as current pantries, and grocery titles are not relabeled as pantries.
+
+**StreetFoodFinder.** Requests to `https://streetfoodfinder.com/v3/c/oh/akron?tab=vendors` and the Canton page receive a Cloudflare "Just a moment" challenge (HTTP 403, or HTTP 200 with the same challenge page), including from headless Chrome. No schedule JSON is returned, so the sync does not write a snapshot and does not invent vendors. A reader that cleared the challenge on 2026-12-17 saw "No vendors match your filters" on the Canton page. The Akron page listed stops, including Akron, Cuyahoga Falls, and Hartville, with venue names and times but no coordinates. Stops without coordinates are not placed on the map.
 
 Normalized fields the card depends on live on `FoodSource` in `src/types/food-source.ts`: kind, location, schedule, access requirements, phone, and optional appointment URL. Unknown requirements stay `null` or empty. The pipeline does not fill them in.
 
@@ -175,11 +185,12 @@ src/
     counties.ts                 Stark and Summit, plus the shape for the next county
     alert-radius.ts             1–20 miles, default 5
   format/                       Card text for hours, phone links, and requirements
-  geo/                          Miles between points, and the radius filter
-  sources/                      One adapter stub per approved feed, plus the registry
-  store/                        Snapshot store interface the sync writes through
-  sync/                         Daily pipeline and record checks
+  geo/                          Miles between points, the radius filter, and county outlines
+  sources/                      Three live adapters and seven stubs, plus the registry
+  store/                        JSON snapshot store
+  sync/                         Daily pipeline, record checks, and `npm run sync`
   types/food-source.ts          FoodSource, kinds, and source ids
+public/data/snapshots.json      County-and-source snapshots written by sync
 ```
 
 ## Scripts
@@ -188,11 +199,10 @@ src/
 npm install
 npm run typecheck
 npm test
+npm run sync
 npm run dev
 ```
 
-Node.js 22 or newer. `npm test` runs the unit tests for counties, the radius, record validation, the sync's refusal to invent rows, private-issue routing, and the feedback handler's refusal to keep a public report. `npm run dev` opens the shell: the county picker, the radius slider, and an empty map. Add `?reportPreview=1` to open the private issue form against the development-only listing.
+Node.js 22 or newer. `npm test` runs the unit tests for counties, the radius, record validation, the source parsers, the snapshot store, private-issue routing, and the feedback handler's refusal to keep a public report. Parser tests use recorded fixtures and do not call the live directories. `npm run sync` fetches the live sources, writes `public/data/snapshots.json`, and prints one line per county and source. `npm run dev` loads that snapshot: the county picker, the radius slider, a button for each stored pantry, and a private issue report on the detail card. Add `?reportPreview=1` to open the form against the development-only listing.
 
-## Scaffold limits
-
-This repository is the typed starter. It contains no pantry dataset and no credentials. Mailbox addresses and SMTP settings stay in the environment. `App` passes an empty source list until a `FoodSourceStore` is connected. `FoodMap` has no tile provider and does not request device location yet. Private issue reports are delivered through the configured transport and are not stored. Wiring the map tiles, device location, and each adapter against its public feed is the next layer on top of this model.
+Mailbox addresses and SMTP settings stay in the environment. `FoodMap` has no tile provider and does not request device location yet. Private issue reports are delivered through the configured transport and are not stored. The other seven source adapters are still stubs.
