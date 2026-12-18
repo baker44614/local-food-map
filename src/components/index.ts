@@ -2,3 +2,4 @@ export { AlertRadiusControl, type AlertRadiusControlProps } from "./AlertRadiusC
 export { CountyPicker, type CountyPickerProps } from "./CountyPicker";
 export { FoodMap, type FoodMapProps } from "./FoodMap";
 export { PantryDetailCard, type PantryDetailCardProps } from "./PantryDetailCard";
+export { PrivateIssueReportForm, type PrivateIssueReportFormProps } from "./PrivateIssueReportForm";
