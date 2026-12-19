@@ -34,13 +34,13 @@ The picker offers every county with `status: "active"`. At launch that is Stark 
 
 Pins are food pantries, food banks, street carts, and mobile food vendors. Producer points from the Ohio Local Food Producers feed are stored as `local_producer` and stay off this map until a producer layer exists.
 
-The basemap is not connected yet. `FoodMap` renders one button per pin so a click still opens the detail card. A tile library can replace the list later without changing `FoodSource`.
+`FoodMap` draws an OpenStreetMap basemap with Leaflet and places one clickable marker on each stored pantry, food bank, or mobile vendor in the selected county. Choosing a county fits the map to that county's listings. A name list under the map stays available for browsing.
 
 ### Alert radius
 
 A person chooses an integer radius from **1 to 20 miles**. The default is **5 miles**.
 
-The radius is applied when the map is read, against the device location, using great-circle miles. Changing it does not refetch the directories. Until a location is shared, the control still shows the selected radius and the map waits.
+The radius is applied when the map is read, against the device location or a point chosen on the map, using great-circle miles. Changing it does not refetch the directories. **Use my location** asks the browser for a position and falls back to a short message if permission is denied or the sensor is missing. The map then draws the radius circle, highlights listings inside it, and still shows every listing in the selected county.
 
 ### Pantry detail card
 
@@ -165,7 +165,8 @@ src/
   app/App.tsx                   Composes the picker, radius, map, and card
   components/
     CountyPicker.tsx            Active counties
-    FoodMap.tsx                 Pin list for the selected county
+    FoodMap.tsx                 Leaflet map of the selected county
+    LocationControl.tsx         Use my location, with a denied/unavailable fallback
     AlertRadiusControl.tsx      1–20 mile slider, caller supplies the default of 5
     PantryDetailCard.tsx        Hours, requirements, phone, appointment, report control
     PrivateIssueReportForm.tsx  Private issue form; submissions are not shown publicly
@@ -201,8 +202,9 @@ npm run typecheck
 npm test
 npm run sync
 npm run dev
+npm run build
 ```
 
-Node.js 22 or newer. `npm test` runs the unit tests for counties, the radius, record validation, the source parsers, the snapshot store, private-issue routing, and the feedback handler's refusal to keep a public report. Parser tests use recorded fixtures and do not call the live directories. `npm run sync` fetches the live sources, writes `public/data/snapshots.json`, and prints one line per county and source. `npm run dev` loads that snapshot: the county picker, the radius slider, a button for each stored pantry, and a private issue report on the detail card. Add `?reportPreview=1` to open the form against the development-only listing.
+Node.js 22 or newer. `npm test` runs the unit tests for counties, the radius, record validation, the source parsers, the snapshot store, private-issue routing, and the feedback handler's refusal to keep a public report. Parser tests use recorded fixtures and do not call the live directories. `npm run sync` fetches the live sources, writes `public/data/snapshots.json`, and prints one line per county and source. `npm run dev` loads that snapshot: the county picker, the radius slider, the interactive map, and a private issue report on the detail card. Add `?reportPreview=1` to open the form against the development-only listing. `npm run build` typechecks and writes a production bundle.
 
-Mailbox addresses and SMTP settings stay in the environment. `FoodMap` has no tile provider and does not request device location yet. Private issue reports are delivered through the configured transport and are not stored. The other seven source adapters are still stubs.
+Mailbox addresses and SMTP settings stay in the environment. Private issue reports are delivered through the configured transport and are not stored. The other seven source adapters are still stubs.

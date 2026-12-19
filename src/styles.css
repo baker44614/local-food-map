@@ -1,3 +1,267 @@
+:root {
+  color: #1c1917;
+  background: #f4f1ea;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  padding: 0.9rem 1rem 0.4rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.45rem;
+}
+
+.app-header p {
+  margin: 0.2rem 0 0;
+  color: #57534e;
+}
+
+.app-controls {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem 0.85rem;
+}
+
+.county-picker,
+.alert-radius,
+.location-control {
+  margin: 0;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #d6d3d1;
+  border-radius: 0.7rem;
+  background: #fff;
+}
+
+.county-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  align-items: center;
+}
+
+.county-picker legend,
+.alert-radius {
+  font-weight: 600;
+}
+
+.county-picker label {
+  display: inline-flex;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.alert-radius {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.alert-radius input[type="range"] {
+  width: 100%;
+}
+
+.location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.location-control button,
+.listing-browser button,
+.pantry-detail button,
+.private-issue-report button {
+  border: 1px solid #a8a29e;
+  background: #1f4d3a;
+  color: #fff;
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.75rem;
+  cursor: pointer;
+}
+
+.location-control button.secondary,
+.pantry-detail header button,
+.private-issue-report .actions button[type="button"] {
+  background: #fff;
+  color: #1c1917;
+}
+
+.location-control button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.location-status,
+.food-map-header p,
+.banner {
+  margin: 0.45rem 0 0;
+  color: #44403c;
+}
+
+.banner {
+  margin: 0 1rem 0.75rem;
+}
+
+.banner.error {
+  color: #8a1f11;
+}
+
+.app-body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: 0;
+}
+
+.food-map {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 0 1rem 1rem;
+}
+
+.food-map-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.food-map-canvas {
+  margin-top: 0.6rem;
+  height: min(68vh, 42rem);
+  min-height: 22rem;
+  border: 1px solid #d6d3d1;
+  border-radius: 0.8rem;
+  overflow: hidden;
+  background: #dbe4ea;
+}
+
+.listing-browser {
+  margin-top: 0.7rem;
+  background: #fff;
+  border: 1px solid #d6d3d1;
+  border-radius: 0.7rem;
+  padding: 0.55rem 0.75rem;
+}
+
+.listing-browser summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.listing-browser ul {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  max-height: 14rem;
+  overflow: auto;
+}
+
+.listing-browser li + li {
+  margin-top: 0.35rem;
+}
+
+.listing-browser button {
+  width: 100%;
+  text-align: left;
+  background: #f5f5f4;
+  color: #1c1917;
+}
+
+.listing-browser button[aria-pressed="true"],
+.listing-browser button.nearby {
+  border-color: #1f4d3a;
+}
+
+.listing-browser button.nearby {
+  background: #e8f3ec;
+}
+
+.pantry-detail {
+  margin: 0 1rem 1rem;
+  padding: 0.9rem 1rem 1rem;
+  background: #fff;
+  border: 1px solid #d6d3d1;
+  border-radius: 0.8rem;
+}
+
+.pantry-detail header {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.pantry-detail h2,
+.pantry-detail h3 {
+  margin: 0 0 0.4rem;
+}
+
+.pantry-detail section {
+  margin-top: 0.8rem;
+}
+
+.pantry-detail a {
+  color: #1d4ed8;
+}
+
+.map-pin {
+  background: transparent;
+  border: 0;
+}
+
+.map-pin-dot {
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin: 3px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 35%);
+  background: #1f4d3a;
+}
+
+.map-pin-nearby .map-pin-dot {
+  background: #15803d;
+  width: 18px;
+  height: 18px;
+  margin: 2px;
+}
+
+.map-pin-outside .map-pin-dot {
+  background: #a8a29e;
+}
+
+.map-pin-selected .map-pin-dot {
+  background: #b45309;
+  width: 20px;
+  height: 20px;
+  margin: 1px;
+}
+
 .report-issue-trigger {
   margin: 0.75rem 0 0;
 }
@@ -47,7 +311,6 @@
   width: 100%;
   max-width: 36rem;
   margin-top: 0.25rem;
-  box-sizing: border-box;
 }
 
 .private-issue-report .actions {
@@ -58,4 +321,47 @@
 
 .private-issue-report .error {
   color: #8a1f11;
+}
+
+@media (max-width: 899px) {
+  .app-body.has-detail .pantry-detail {
+    position: fixed;
+    left: 0.5rem;
+    right: 0.5rem;
+    bottom: 0.5rem;
+    z-index: 2000;
+    margin: 0;
+    max-height: min(58vh, 28rem);
+    overflow: auto;
+    box-shadow: 0 10px 28px rgb(28 25 23 / 22%);
+  }
+
+  .app-body.has-detail {
+    padding-bottom: min(58vh, 28rem);
+  }
+}
+
+@media (min-width: 900px) {
+  .app-controls {
+    grid-template-columns: minmax(16rem, 1.1fr) minmax(16rem, 1fr) minmax(18rem, 1.2fr);
+    align-items: start;
+  }
+
+  .app-body.has-detail {
+    grid-template-columns: minmax(0, 1.6fr) minmax(20rem, 0.9fr);
+    align-items: start;
+  }
+
+  .food-map-canvas {
+    height: calc(100vh - 16rem);
+    min-height: 28rem;
+  }
+
+  .pantry-detail {
+    margin: 0 1rem 1rem 0;
+    max-height: calc(100vh - 16rem);
+    overflow: auto;
+    position: sticky;
+    top: 0.75rem;
+  }
 }

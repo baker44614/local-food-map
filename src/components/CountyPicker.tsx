@@ -12,7 +12,7 @@ export function CountyPicker({ counties, selectedCountyId, onSelect }: CountyPic
   const choices = counties.filter((county) => county.status === "active");
 
   return (
-    <fieldset>
+    <fieldset className="county-picker">
       <legend>County</legend>
       {choices.map((county) => (
         <label key={county.id}>

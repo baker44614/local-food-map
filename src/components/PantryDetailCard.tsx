@@ -30,7 +30,7 @@ export function PantryDetailCard({ source, onClose }: PantryDetailCardProps) {
   const address = addressLine(source);
 
   return (
-    <article aria-label={source.name}>
+    <article className="pantry-detail" id="pantry-detail" tabIndex={-1} aria-label={source.name}>
       <header>
         <h2>{source.name}</h2>
         <button type="button" onClick={onClose}>
