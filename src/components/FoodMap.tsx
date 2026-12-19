@@ -2,13 +2,12 @@ import { useEffect, useMemo, useRef } from "react";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import { formatAlertRadius } from "../config/alert-radius";
-import type { County } from "../config/counties";
-import { countyLabel } from "../config/counties";
-import { mappedSourcesForCounty, nearbySourceIds, radiusMeters } from "../geo/map-pins";
+import { tooltipTextNode } from "../format/escape-html";
+import { nearbySourceIds, radiusMeters } from "../geo/map-pins";
 import type { FoodSource, GeoPoint } from "../types/food-source";
 
 export interface FoodMapProps {
-  county: County;
+  title: string;
   sources: readonly FoodSource[];
   radiusMiles: number;
   /** Device location or a map-chosen reference point. Null until one is set. */
@@ -19,6 +18,8 @@ export interface FoodMapProps {
   onSetReferencePoint: (point: GeoPoint) => void;
   /** Incremented when the user shares a location so the map can pan to it. */
   locateRequestId: number;
+  /** Changes when the county filter or listing set should reframe the map. */
+  fitKey: string;
 }
 
 type PinTone = "default" | "nearby" | "outside" | "selected";
@@ -32,16 +33,9 @@ function pinIcon(tone: PinTone): L.DivIcon {
   });
 }
 
-function countyBounds(county: County): L.LatLngBoundsExpression {
-  return [
-    [county.bounds.south, county.bounds.west],
-    [county.bounds.north, county.bounds.east],
-  ];
-}
-
-function fitCounty(map: L.Map, county: County, pins: readonly FoodSource[]): void {
+function fitListings(map: L.Map, pins: readonly FoodSource[]): void {
   if (pins.length === 0) {
-    map.fitBounds(countyBounds(county), { padding: [28, 28], maxZoom: 12 });
+    map.setView([40.97, -81.45], 9);
     return;
   }
   const bounds = L.latLngBounds(
@@ -51,12 +45,12 @@ function fitCounty(map: L.Map, county: County, pins: readonly FoodSource[]): voi
 }
 
 /**
- * Interactive OpenStreetMap view of the selected county's listings.
+ * Interactive OpenStreetMap view of the visible listings.
  * Markers open the existing detail card. The alert radius highlights nearby
- * listings without hiding the rest of the county.
+ * listings without hiding the rest of the current view.
  */
 export function FoodMap({
-  county,
+  title,
   sources,
   radiusMiles,
   origin,
@@ -65,6 +59,7 @@ export function FoodMap({
   onSelectSource,
   onSetReferencePoint,
   locateRequestId,
+  fitKey,
 }: FoodMapProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
@@ -72,16 +67,13 @@ export function FoodMap({
   const radiusLayerRef = useRef<L.LayerGroup | null>(null);
   const onSelectSourceRef = useRef(onSelectSource);
   const onSetReferencePointRef = useRef(onSetReferencePoint);
-  const fittedCountyRef = useRef<string | null>(null);
+  const fittedKeyRef = useRef<string | null>(null);
   const lastLocateRequestRef = useRef(0);
 
   onSelectSourceRef.current = onSelectSource;
   onSetReferencePointRef.current = onSetReferencePoint;
 
-  const pins = useMemo(
-    () => mappedSourcesForCounty(county.id, sources),
-    [county.id, sources],
-  );
+  const pins = sources;
   const nearbyIds = useMemo(
     () => nearbySourceIds(origin, pins, radiusMiles),
     [origin, pins, radiusMiles],
@@ -113,7 +105,7 @@ export function FoodMap({
     mapRef.current = map;
     markersRef.current = markers;
     radiusLayerRef.current = radiusLayer;
-    map.setView([county.center.latitude, county.center.longitude], 10);
+    map.setView([40.97, -81.45], 9);
 
     const resize = () => {
       map.invalidateSize();
@@ -128,9 +120,8 @@ export function FoodMap({
       mapRef.current = null;
       markersRef.current = null;
       radiusLayerRef.current = null;
-      fittedCountyRef.current = null;
+      fittedKeyRef.current = null;
     };
-    // Keep one map instance. County changes fit the existing view.
   }, []);
 
   useEffect(() => {
@@ -156,7 +147,7 @@ export function FoodMap({
         riseOnHover: true,
         zIndexOffset: pin.id === selectedSourceId ? 600 : nearby ? 200 : 0,
       });
-      marker.bindTooltip(pin.name, { direction: "top", offset: [0, -10] });
+      marker.bindTooltip(tooltipTextNode(pin.name), { direction: "top", offset: [0, -10] });
       marker.on("click", (event) => {
         L.DomEvent.stopPropagation(event);
         onSelectSourceRef.current(pin.id);
@@ -188,7 +179,7 @@ export function FoodMap({
       fillColor: originKind === "device" ? "#2563eb" : "#0f766e",
       fillOpacity: 1,
     })
-      .bindTooltip(originKind === "device" ? "Your location" : "Reference point", {
+      .bindTooltip(tooltipTextNode(originKind === "device" ? "Your location" : "Reference point"), {
         direction: "top",
       })
       .addTo(radiusLayer);
@@ -197,11 +188,10 @@ export function FoodMap({
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
-    const fitKey = `${county.id}:${pins.length}`;
-    if (fittedCountyRef.current === fitKey) return;
-    fittedCountyRef.current = fitKey;
-    fitCounty(map, county, pins);
-  }, [county, pins]);
+    if (fittedKeyRef.current === fitKey) return;
+    fittedKeyRef.current = fitKey;
+    fitListings(map, pins);
+  }, [fitKey, pins]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -224,41 +214,18 @@ export function FoodMap({
   const nearbyCount = origin ? nearbyIds.size : 0;
 
   return (
-    <section className="food-map" aria-label={`${countyLabel(county)} food map`}>
+    <section className="food-map" aria-label={`${title} food map`}>
       <div className="food-map-header">
-        <h2>{countyLabel(county)}</h2>
+        <h2>{title}</h2>
         <p>
           {pins.length === 0
-            ? "No pantries, food banks, or mobile vendors are loaded for this county yet."
+            ? "No pantries, food banks, or mobile vendors are loaded for this view yet."
             : origin
-              ? `${nearbyCount} of ${pins.length} listings ${nearbyCount === 1 ? "is" : "are"} within ${formatAlertRadius(radiusMiles)}. Every listing in this county stays on the map.`
+              ? `${nearbyCount} of ${pins.length} listings ${nearbyCount === 1 ? "is" : "are"} within ${formatAlertRadius(radiusMiles)}. Nearby pantries stay visible across county lines.`
               : `${pins.length} listings. Alert radius is ${formatAlertRadius(radiusMiles)} and applies after you share a location or tap the map.`}
         </p>
       </div>
       <div ref={containerRef} className="food-map-canvas" role="application" aria-label="Interactive pantry map" />
-      {pins.length > 0 ? (
-        <details className="listing-browser">
-          <summary>Browse {pins.length} listings by name</summary>
-          <ul>
-            {pins.map((source) => {
-              const nearby = origin ? nearbyIds.has(source.id) : false;
-              return (
-                <li key={source.id}>
-                  <button
-                    type="button"
-                    aria-pressed={source.id === selectedSourceId}
-                    className={nearby ? "nearby" : undefined}
-                    onClick={() => onSelectSource(source.id)}
-                  >
-                    {source.name}
-                    {nearby ? " · nearby" : ""}
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </details>
-      ) : null}
     </section>
   );
 }

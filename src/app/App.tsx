@@ -1,14 +1,23 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   AlertRadiusControl,
   CountyPicker,
   FoodMap,
   LocationControl,
   PantryDetailCard,
+  PantryList,
+  ViewToggle,
   type LocationStatus,
+  type ViewMode,
 } from "../components";
 import { ALERT_RADIUS_DEFAULT_MILES } from "../config/alert-radius";
-import { getActiveCounties, getCounty } from "../config/counties";
+import {
+  ALL_COUNTIES_ID,
+  countyLabel,
+  getActiveCounties,
+  getCounty,
+} from "../config/counties";
+import { visibleMappedSources } from "../geo/visible-listings";
 import { loadStoredFoodSources } from "../store/snapshot-file";
 import type { FoodSource, GeoPoint } from "../types/food-source";
 
@@ -27,10 +36,17 @@ function reportPreviewRequested(): boolean {
   );
 }
 
+function viewTitle(countyId: string): string {
+  if (countyId === ALL_COUNTIES_ID) return "All counties";
+  const county = getCounty(countyId);
+  return county ? countyLabel(county) : "All counties";
+}
+
 export function App() {
   const previewRequested = reportPreviewRequested();
   const counties = getActiveCounties();
-  const [countyId, setCountyId] = useState(counties[0]?.id ?? "");
+  const [countyId, setCountyId] = useState(ALL_COUNTIES_ID);
+  const [viewMode, setViewMode] = useState<ViewMode>("map");
   const [radiusMiles, setRadiusMiles] = useState(ALERT_RADIUS_DEFAULT_MILES);
   const [selectedSourceId, setSelectedSourceId] = useState<string | null>(null);
   const [storedSources, setStoredSources] = useState<readonly FoodSource[]>([]);
@@ -40,9 +56,19 @@ export function App() {
   const [originKind, setOriginKind] = useState<"device" | "map" | null>(null);
   const [locationStatus, setLocationStatus] = useState<LocationStatus>("idle");
   const [locateRequestId, setLocateRequestId] = useState(0);
-  const county = getCounty(countyId);
   const sources = previewRequested ? previewSources : storedSources;
+  const visibleSources = useMemo(
+    () =>
+      visibleMappedSources({
+        sources,
+        countyId,
+        origin,
+        radiusMiles,
+      }),
+    [sources, countyId, origin, radiusMiles],
+  );
   const selected = sources.find((source) => source.id === selectedSourceId) ?? null;
+  const title = viewTitle(countyId);
 
   useEffect(() => {
     if (!selectedSourceId) return;
@@ -73,6 +99,12 @@ export function App() {
     };
   }, [previewRequested]);
 
+  function activateRadiusSearch(nextOrigin: GeoPoint, kind: "device" | "map") {
+    setOrigin(nextOrigin);
+    setOriginKind(kind);
+    setCountyId(ALL_COUNTIES_ID);
+  }
+
   function requestLocation() {
     if (typeof navigator === "undefined" || !navigator.geolocation) {
       setLocationStatus("unavailable");
@@ -81,11 +113,13 @@ export function App() {
     setLocationStatus("locating");
     navigator.geolocation.getCurrentPosition(
       (position) => {
-        setOrigin({
-          latitude: position.coords.latitude,
-          longitude: position.coords.longitude,
-        });
-        setOriginKind("device");
+        activateRadiusSearch(
+          {
+            latitude: position.coords.latitude,
+            longitude: position.coords.longitude,
+          },
+          "device",
+        );
         setLocationStatus("ready");
         setLocateRequestId((current) => current + 1);
       },
@@ -99,8 +133,11 @@ export function App() {
   return (
     <main className="app-shell">
       <header className="app-header">
-        <h1>Local food map</h1>
-        <p>Pantries in Stark County and Summit County, Ohio.</p>
+        <div>
+          <h1>Local food map</h1>
+          <p>Pantries in Stark County and Summit County, Ohio.</p>
+        </div>
+        <ViewToggle mode={viewMode} onChange={setViewMode} />
       </header>
       <div className="app-controls">
         <CountyPicker
@@ -129,24 +166,31 @@ export function App() {
       ) : null}
       {loadError ? <p className="banner error">{loadError}</p> : null}
       <div className={`app-body${selected ? " has-detail" : ""}`}>
-        {county ? (
+        {viewMode === "map" ? (
           <FoodMap
-            county={county}
-            sources={sources}
+            title={title}
+            sources={visibleSources}
             radiusMiles={radiusMiles}
             origin={origin}
             originKind={originKind}
             selectedSourceId={selectedSourceId}
             onSelectSource={setSelectedSourceId}
             onSetReferencePoint={(point) => {
-              setOrigin(point);
-              setOriginKind("map");
+              activateRadiusSearch(point, "map");
               if (locationStatus !== "ready") setLocationStatus("idle");
             }}
             locateRequestId={locateRequestId}
+            fitKey={`${countyId}:${visibleSources.length}:${origin ? "radius" : "browse"}`}
           />
         ) : (
-          <p>Choose a county to load the map.</p>
+          <PantryList
+            title={title}
+            sources={visibleSources}
+            radiusMiles={radiusMiles}
+            origin={origin}
+            selectedSourceId={selectedSourceId}
+            onSelectSource={setSelectedSourceId}
+          />
         )}
         {selected ? (
           <PantryDetailCard source={selected} onClose={() => setSelectedSourceId(null)} />

@@ -27,7 +27,33 @@ textarea {
 }
 
 .app-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: start;
   padding: 0.9rem 1rem 0.4rem;
+}
+
+.view-toggle {
+  display: inline-flex;
+  padding: 0.2rem;
+  border: 1px solid #d6d3d1;
+  border-radius: 999px;
+  background: #fff;
+}
+
+.view-toggle button {
+  border: 0;
+  background: transparent;
+  color: #1c1917;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+}
+
+.view-toggle button.active {
+  background: #1f4d3a;
+  color: #fff;
 }
 
 .app-header h1 {
@@ -94,7 +120,8 @@ textarea {
 .location-control button,
 .listing-browser button,
 .pantry-detail button,
-.private-issue-report button {
+.private-issue-report button,
+.list-toolbar button {
   border: 1px solid #a8a29e;
   background: #1f4d3a;
   color: #fff;
@@ -137,11 +164,131 @@ textarea {
   min-height: 0;
 }
 
-.food-map {
+.food-map,
+.pantry-list-view {
   display: flex;
   flex-direction: column;
   min-height: 0;
   padding: 0 1rem 1rem;
+}
+
+.list-toolbar {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.7rem;
+}
+
+.date-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.list-toolbar button {
+  background: #fff;
+  color: #1c1917;
+}
+
+.list-toolbar button.active {
+  background: #1f4d3a;
+  color: #fff;
+}
+
+.date-picker,
+.list-sort {
+  display: grid;
+  gap: 0.25rem;
+  font-weight: 600;
+}
+
+.date-picker input,
+.list-sort select {
+  width: 100%;
+  padding: 0.45rem 0.55rem;
+  border: 1px solid #d6d3d1;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.list-hint {
+  margin: 0.65rem 0 0;
+  color: #44403c;
+}
+
+.pantry-list {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.pantry-row {
+  width: 100%;
+  display: grid;
+  gap: 0.2rem;
+  text-align: left;
+  background: #fff;
+  color: #1c1917;
+  border: 1px solid #d6d3d1;
+  border-radius: 0.75rem;
+  padding: 0.75rem 0.85rem;
+  cursor: pointer;
+}
+
+.pantry-row.nearby {
+  background: #e8f3ec;
+  border-color: #1f4d3a;
+}
+
+.pantry-row.selected {
+  border-color: #b45309;
+  box-shadow: 0 0 0 2px rgb(180 83 9 / 18%);
+}
+
+.pantry-row-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  align-items: start;
+}
+
+.pantry-row-name {
+  font-weight: 700;
+}
+
+.pantry-row-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  justify-content: end;
+}
+
+.badge {
+  border-radius: 999px;
+  padding: 0.1rem 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: #e7e5e4;
+}
+
+.badge.nearby {
+  background: #bbf7d0;
+}
+
+.badge.booking {
+  background: #dbeafe;
+}
+
+.pantry-row-meta,
+.pantry-row-distance {
+  color: #44403c;
+  font-size: 0.92rem;
+}
+
+.pantry-row-distance {
+  font-weight: 600;
+  color: #1f4d3a;
 }
 
 .food-map-header h2 {
@@ -345,6 +492,11 @@ textarea {
   .app-controls {
     grid-template-columns: minmax(16rem, 1.1fr) minmax(16rem, 1fr) minmax(18rem, 1.2fr);
     align-items: start;
+  }
+
+  .list-toolbar {
+    grid-template-columns: minmax(16rem, 1.4fr) minmax(10rem, 0.7fr) minmax(12rem, 0.8fr);
+    align-items: end;
   }
 
   .app-body.has-detail {

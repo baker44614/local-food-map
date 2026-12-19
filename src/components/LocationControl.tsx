@@ -21,10 +21,10 @@ function statusMessage(
     return "Location is unavailable on this device. You can still browse every listing, or tap the map to set a reference point.";
   }
   if (hasOrigin && originKind === "device") {
-    return "Showing the alert radius around your location. Listings outside the radius stay on the map.";
+    return "Showing the alert radius around your location. Listings outside the radius stay in this view.";
   }
   if (hasOrigin && originKind === "map") {
-    return "Showing the alert radius around the map point you chose. Listings outside the radius stay on the map.";
+    return "Showing the alert radius around the map point you chose. Listings outside the radius stay in this view.";
   }
   return "Share your location, or tap the map, to draw the alert radius. Every listing in the selected county stays visible.";
 }

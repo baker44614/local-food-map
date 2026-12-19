@@ -28,19 +28,19 @@ The county picker, map, alert radius, and detail card all read this list. They d
 
 ### County picker
 
-The picker offers every county with `status: "active"`. At launch that is Stark County and Summit County. Choosing a county clears the open detail card and limits the map to that county's snapshot.
+The picker offers **All counties** plus every county with `status: "active"`. At launch that is Stark County and Summit County. Choosing a county clears the open detail card and limits browsing to that county. **All counties** is the default, and a radius search switches back to it so a pantry across the county line is not hidden.
 
 ### Daily-updated map
 
 Pins are food pantries, food banks, street carts, and mobile food vendors. Producer points from the Ohio Local Food Producers feed are stored as `local_producer` and stay off this map until a producer layer exists.
 
-`FoodMap` draws an OpenStreetMap basemap with Leaflet and places one clickable marker on each stored pantry, food bank, or mobile vendor in the selected county. Choosing a county fits the map to that county's listings. A name list under the map stays available for browsing.
+A **Map / List** toggle sits beside the title. `FoodMap` draws an OpenStreetMap basemap with Leaflet and places one clickable marker on each stored pantry, food bank, or mobile vendor in the current view. Choosing a county fits the map to that county's listings. List mode shows the same listings as scan-friendly rows with name, address, upcoming hours, distance when a reference point is set, and a booking badge when online scheduling is published. The list can be filtered by any date, today, this week, or a chosen date, and sorted by soonest opening, closest distance, or name.
 
 ### Alert radius
 
 A person chooses an integer radius from **1 to 20 miles**. The default is **5 miles**.
 
-The radius is applied when the map is read, against the device location or a point chosen on the map, using great-circle miles. Changing it does not refetch the directories. **Use my location** asks the browser for a position and falls back to a short message if permission is denied or the sensor is missing. The map then draws the radius circle, highlights listings inside it, and still shows every listing in the selected county.
+The radius is applied when the map or list is read, against the device location or a point chosen on the map, using great-circle miles. Changing it does not refetch the directories. **Use my location** asks the browser for a position and falls back to a short message if permission is denied or the sensor is missing. The map then draws the radius circle and highlights listings inside it, including pantries across a county line. If a single county is still selected, nearby pantries from the other county stay visible so a border search does not have to be run twice.
 
 ### Pantry detail card
 
@@ -165,7 +165,9 @@ src/
   app/App.tsx                   Composes the picker, radius, map, and card
   components/
     CountyPicker.tsx            Active counties
-    FoodMap.tsx                 Leaflet map of the selected county
+    FoodMap.tsx                 Leaflet map of the current county filter
+    PantryList.tsx              Scan list with date filters and sort options
+    ViewToggle.tsx              Map / List switch
     LocationControl.tsx         Use my location, with a denied/unavailable fallback
     AlertRadiusControl.tsx      1–20 mile slider, caller supplies the default of 5
     PantryDetailCard.tsx        Hours, requirements, phone, appointment, report control
@@ -205,6 +207,6 @@ npm run dev
 npm run build
 ```
 
-Node.js 22 or newer. `npm test` runs the unit tests for counties, the radius, record validation, the source parsers, the snapshot store, private-issue routing, and the feedback handler's refusal to keep a public report. Parser tests use recorded fixtures and do not call the live directories. `npm run sync` fetches the live sources, writes `public/data/snapshots.json`, and prints one line per county and source. `npm run dev` loads that snapshot: the county picker, the radius slider, the interactive map, and a private issue report on the detail card. Add `?reportPreview=1` to open the form against the development-only listing. `npm run build` typechecks and writes a production bundle.
+Node.js 22 or newer. `npm test` runs the unit tests for counties, the radius, record validation, the source parsers, the snapshot store, private-issue routing, and the feedback handler's refusal to keep a public report. Parser tests use recorded fixtures and do not call the live directories. `npm run sync` fetches the live sources, writes `public/data/snapshots.json`, and prints one line per county and source. `npm run dev` loads that snapshot: the county picker, the radius slider, the Map / List toggle, and a private issue report on the detail card. Add `?reportPreview=1` to open the form against the development-only listing. `npm run build` typechecks and writes a production bundle.
 
 Mailbox addresses and SMTP settings stay in the environment. Private issue reports are delivered through the configured transport and are not stored. The other seven source adapters are still stubs.
