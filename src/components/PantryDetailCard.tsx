@@ -27,6 +27,7 @@ export function PantryDetailCard({ source, onClose }: PantryDetailCardProps) {
   const requirements = requirementLines(source.requirements);
   const appointment =
     source.appointmentUrl && isHttpUrl(source.appointmentUrl) ? source.appointmentUrl : null;
+  const website = source.websiteUrl && isHttpUrl(source.websiteUrl) ? source.websiteUrl : null;
   const address = addressLine(source);
 
   return (
@@ -53,7 +54,10 @@ export function PantryDetailCard({ source, onClose }: PantryDetailCardProps) {
       <section>
         <h3>Requirements</h3>
         {requirements.length === 0 ? (
-          <p>No requirements were published by the source.</p>
+          <p>
+            No requirements were published by the source.
+            {website ? " Check the pantry website for current requirements and details." : ""}
+          </p>
         ) : (
           <dl>
             {requirements.map((line) => (
@@ -73,9 +77,18 @@ export function PantryDetailCard({ source, onClose }: PantryDetailCardProps) {
           <p>No phone number was published by the source.</p>
         )}
       </section>
+      {website ? (
+        <p>
+          <a href={website} target="_blank" rel="noopener noreferrer">
+            Website
+          </a>
+        </p>
+      ) : null}
       {appointment ? (
         <p>
-          <a href={appointment}>Book an appointment</a>
+          <a href={appointment} target="_blank" rel="noopener noreferrer">
+            Book an appointment
+          </a>
         </p>
       ) : null}
       <p>Last synced {source.lastSyncedAt}</p>

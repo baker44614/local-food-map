@@ -49,7 +49,9 @@ Clicking a pin opens a card for that place:
 - **Date and hours.** A weekly pantry shows weekdays and a clock span. A cart or a one-day distribution shows the calendar date and time. If the source only published wording such as "until food runs out", that wording is shown. If the source published no hours, the card says so.
 - **Requirements.** Residency, ZIP code limits, whether church-service attendance is required, identification notes, and letter-of-proxy notes. Each line appears only when that source published it.
 - **Phone.** The published number is a `tel:` link so a phone can dial it. When the source published no number, the card says so.
+- **Website.** A "Website" link opens the pantry's verified official site in a new tab when one is known. The Remedy Church link is `https://www.theremedynation.org/`.
 - **Appointment.** A "Book an appointment" link is rendered only when the record has an `http` or `https` scheduling URL. Sites that do not offer online self-scheduling get no button.
+- **Requirements.** If the finder published no requirements, the card says so and, when a website is known, points the reader to that site for current details.
 
 The card also shows the timestamp of the sync that stored the row.
 

@@ -114,6 +114,11 @@ export interface FoodSource {
   requirements: AccessRequirements;
   /** Set only when the site publishes an online self-scheduling page. */
   appointmentUrl: string | null;
+  /**
+   * Official pantry or host-organization website.
+   * Distinct from `appointmentUrl`, which is only an online booking page.
+   */
+  websiteUrl: string | null;
   sourceId: DataSourceId;
   sourceRecordId: string;
   /** ISO-8601 timestamp written by the sync that stored this row. */

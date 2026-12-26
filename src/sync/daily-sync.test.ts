@@ -46,6 +46,7 @@ function fixture(overrides: Partial<FoodSource> = {}): FoodSource {
       zipCodes: ["44702"],
     },
     appointmentUrl: "https://example.org/schedule",
+    websiteUrl: null,
     sourceId,
     sourceRecordId,
     lastSyncedAt: "2020-01-01T00:00:00.000Z",

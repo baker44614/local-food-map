@@ -20,6 +20,7 @@ function record(sourceRecordId: string, countyId: string): FoodSource {
     schedule: [],
     requirements: unknownRequirements(),
     appointmentUrl: null,
+    websiteUrl: null,
     sourceId: "feeding-america",
     sourceRecordId,
     lastSyncedAt: "2026-12-17T12:00:00.000Z",

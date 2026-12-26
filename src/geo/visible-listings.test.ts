@@ -21,6 +21,7 @@ function pantry(
     schedule: [],
     requirements: unknownRequirements(),
     appointmentUrl: null,
+    websiteUrl: null,
     sourceId: "feeding-america",
     sourceRecordId: recordId,
     lastSyncedAt: "2026-12-17T00:00:00.000Z",

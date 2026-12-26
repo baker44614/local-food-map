@@ -1,6 +1,7 @@
 import type { County } from "../config/counties";
 import { AdapterNotImplementedError, type SourceAdapter } from "../sources/adapter";
 import type { FoodSourceStore } from "../store/food-source-store";
+import { withPantryWebsite } from "../sources/pantry-websites";
 import type { DataSourceId, FoodSource } from "../types/food-source";
 import { validateFoodSourceBatch } from "./validate";
 
@@ -51,7 +52,9 @@ async function syncSource(
 
   let records: readonly FoodSource[];
   try {
-    records = await adapter.fetch({ county, syncedAt, env: input.env });
+    records = (await adapter.fetch({ county, syncedAt, env: input.env })).map((record) =>
+      withPantryWebsite({ ...record, websiteUrl: record.websiteUrl ?? null }),
+    );
   } catch (error) {
     if (error instanceof AdapterNotImplementedError) {
       return {

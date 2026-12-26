@@ -16,6 +16,7 @@ function sourceAt(recordId: string, latitude: number): FoodSource {
     schedule: [],
     requirements: unknownRequirements(),
     appointmentUrl: null,
+    websiteUrl: null,
     sourceId: "ohio-211",
     sourceRecordId: recordId,
     lastSyncedAt: "2026-12-17T00:00:00.000Z",

@@ -118,28 +118,43 @@ export function PantryList({
           {rows.map((source) => {
             const nearby = origin ? nearbyIds.has(source.id) : false;
             const booking = Boolean(source.appointmentUrl && isHttpUrl(source.appointmentUrl));
+            const website = source.websiteUrl && isHttpUrl(source.websiteUrl) ? source.websiteUrl : null;
             const distance = origin ? distanceMiles(origin, source.location) : null;
             return (
               <li key={source.id}>
-                <button
-                  type="button"
+                <div
                   className={`pantry-row${nearby ? " nearby" : ""}${source.id === selectedSourceId ? " selected" : ""}`}
-                  aria-pressed={source.id === selectedSourceId}
-                  onClick={() => onSelectSource(source.id)}
                 >
-                  <span className="pantry-row-top">
-                    <span className="pantry-row-name">{source.name}</span>
-                    <span className="pantry-row-badges">
-                      {nearby ? <span className="badge nearby">Nearby</span> : null}
-                      {booking ? <span className="badge booking">Book online</span> : null}
+                  <button
+                    type="button"
+                    className="pantry-row-main"
+                    aria-pressed={source.id === selectedSourceId}
+                    onClick={() => onSelectSource(source.id)}
+                  >
+                    <span className="pantry-row-top">
+                      <span className="pantry-row-name">{source.name}</span>
+                      <span className="pantry-row-badges">
+                        {nearby ? <span className="badge nearby">Nearby</span> : null}
+                        {booking ? <span className="badge booking">Book online</span> : null}
+                      </span>
                     </span>
-                  </span>
-                  <span className="pantry-row-meta">{placeLine(source)}</span>
-                  <span className="pantry-row-meta">{upcomingHoursSummary(source.schedule)}</span>
-                  {distance !== null ? (
-                    <span className="pantry-row-distance">{formatDistanceMiles(distance)}</span>
+                    <span className="pantry-row-meta">{placeLine(source)}</span>
+                    <span className="pantry-row-meta">{upcomingHoursSummary(source.schedule)}</span>
+                    {distance !== null ? (
+                      <span className="pantry-row-distance">{formatDistanceMiles(distance)}</span>
+                    ) : null}
+                  </button>
+                  {website ? (
+                    <a
+                      className="pantry-row-website"
+                      href={website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Website
+                    </a>
                   ) : null}
-                </button>
+                </div>
               </li>
             );
           })}
