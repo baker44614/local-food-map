@@ -1,3 +1,4 @@
+import { withPantryWebsite } from "../sources/pantry-websites";
 import type { FoodSourceSnapshot } from "./food-source-store";
 import type { FoodSource } from "../types/food-source";
 
@@ -23,7 +24,14 @@ export function foodSourcesFromSnapshotDocument(document: unknown): FoodSource[]
     if (!snapshot || !Array.isArray(snapshot.records)) {
       throw new Error("Snapshot file has an entry without records.");
     }
-    records.push(...snapshot.records);
+    records.push(
+      ...snapshot.records.map((record) =>
+        withPantryWebsite({
+          ...record,
+          websiteUrl: record.websiteUrl ?? null,
+        }),
+      ),
+    );
   }
   return records;
 }

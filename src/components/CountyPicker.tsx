@@ -1,5 +1,5 @@
 import type { County } from "../config/counties";
-import { countyLabel } from "../config/counties";
+import { ALL_COUNTIES_ID, countyLabel } from "../config/counties";
 
 export interface CountyPickerProps {
   counties: readonly County[];
@@ -12,8 +12,18 @@ export function CountyPicker({ counties, selectedCountyId, onSelect }: CountyPic
   const choices = counties.filter((county) => county.status === "active");
 
   return (
-    <fieldset>
+    <fieldset className="county-picker">
       <legend>County</legend>
+      <label>
+        <input
+          type="radio"
+          name="county"
+          value={ALL_COUNTIES_ID}
+          checked={selectedCountyId === ALL_COUNTIES_ID}
+          onChange={() => onSelect(ALL_COUNTIES_ID)}
+        />
+        All counties
+      </label>
       {choices.map((county) => (
         <label key={county.id}>
           <input

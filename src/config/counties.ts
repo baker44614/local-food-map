@@ -8,6 +8,8 @@ import type { DataSourceId, GeoBounds, GeoPoint } from "../types/food-source";
  */
 export const STARK_COUNTY_ID = "39151";
 export const SUMMIT_COUNTY_ID = "39153";
+/** Optional browse filter that shows every active county. */
+export const ALL_COUNTIES_ID = "all";
 
 export type CountyStatus = "active" | "inactive";
 

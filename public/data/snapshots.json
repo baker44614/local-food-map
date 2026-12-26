@@ -69,7 +69,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1089",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1232",
@@ -114,7 +115,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1232",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.louisvillecommunitycupboard.org/"
         },
         {
           "id": "feeding-america:1267",
@@ -173,7 +175,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1267",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1445",
@@ -232,7 +235,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1445",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1464",
@@ -270,7 +274,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1464",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1542",
@@ -322,7 +327,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1542",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1585",
@@ -367,7 +373,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1585",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://graceucccanton.com/"
         },
         {
           "id": "feeding-america:1875",
@@ -671,7 +678,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1875",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.salvationarmyusa.org/oh/massillon/"
         },
         {
           "id": "feeding-america:1879",
@@ -723,7 +731,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1879",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1943",
@@ -768,7 +777,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1943",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://northcantonchurch.org/"
         },
         {
           "id": "feeding-america:2553",
@@ -813,7 +823,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "2553",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:2967",
@@ -984,7 +995,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "2967",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:3435",
@@ -1029,7 +1041,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "3435",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:3461",
@@ -1200,7 +1213,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "3461",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.ccdoy.org/locations/catholic-charities-serving-portage-stark-counties/"
         },
         {
           "id": "feeding-america:402",
@@ -1301,7 +1315,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "402",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.laketownshipfish.org/"
         },
         {
           "id": "feeding-america:4441",
@@ -1353,7 +1368,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "4441",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:5134",
@@ -1412,7 +1428,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "5134",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://allsaintstemple.org/"
         },
         {
           "id": "feeding-america:5135",
@@ -1464,7 +1481,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "5135",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://perryhelpingperry.com/"
         },
         {
           "id": "feeding-america:5179",
@@ -1516,7 +1534,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "5179",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:577",
@@ -1638,7 +1657,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "577",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://alliancecommunitypantry.org/"
         },
         {
           "id": "feeding-america:6046",
@@ -1690,7 +1710,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6046",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6065",
@@ -1735,7 +1756,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6065",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:608",
@@ -1878,7 +1900,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "608",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.salvationarmyusa.org/oh/alliance/west-main-street-corps/hunger/"
         },
         {
           "id": "feeding-america:6118",
@@ -1923,7 +1946,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6118",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:614",
@@ -2094,7 +2118,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "614",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.starkhunger.org/"
         },
         {
           "id": "feeding-america:6242",
@@ -2139,7 +2164,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6242",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:625",
@@ -2177,7 +2203,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "625",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6329",
@@ -2229,7 +2256,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6329",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6401",
@@ -2281,7 +2309,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6401",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://totallivingcenter.org/"
         },
         {
           "id": "feeding-america:6406",
@@ -2333,7 +2362,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6406",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6726",
@@ -2385,7 +2415,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6726",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:7201",
@@ -2430,7 +2461,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "7201",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:7333",
@@ -2545,7 +2577,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "7333",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.akroncantonfoodbank.org/foodbank-food-pantries"
         },
         {
           "id": "feeding-america:7436",
@@ -2597,7 +2630,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "7436",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:7515",
@@ -2649,7 +2683,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "7515",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:765",
@@ -2708,7 +2743,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "765",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:7673",
@@ -2753,7 +2789,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "7673",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:7752",
@@ -2798,7 +2835,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "7752",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:789",
@@ -2850,7 +2888,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "789",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8017",
@@ -2951,7 +2990,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8017",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8104",
@@ -3003,7 +3043,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8104",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8106",
@@ -3055,7 +3096,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8106",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8448",
@@ -3107,7 +3149,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8448",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8500",
@@ -3159,7 +3202,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8500",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8501",
@@ -3211,7 +3255,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8501",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8502",
@@ -3263,7 +3308,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8502",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8503",
@@ -3301,7 +3347,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8503",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8504",
@@ -3346,7 +3393,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8504",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8505",
@@ -3398,7 +3446,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8505",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:854",
@@ -3492,7 +3541,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "854",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.salvationarmyusa.org/oh/canton/market-avenue-south-corps/hunger/"
         },
         {
           "id": "feeding-america:8608",
@@ -3565,7 +3615,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8608",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8695",
@@ -3617,7 +3668,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8695",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8696",
@@ -3655,7 +3707,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8696",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8697",
@@ -3700,7 +3753,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8697",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8878",
@@ -3738,7 +3792,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8878",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8923",
@@ -3832,7 +3887,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8923",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8929",
@@ -3926,7 +3982,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8929",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://cantonforallpeople.org/"
         },
         {
           "id": "feeding-america:9017",
@@ -3971,7 +4028,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9017",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9313",
@@ -4023,7 +4081,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9313",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9616",
@@ -4061,7 +4120,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9616",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:968",
@@ -4155,7 +4215,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "968",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9918",
@@ -4200,7 +4261,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9918",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         }
       ]
     },
@@ -4267,7 +4329,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1109",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1119",
@@ -4368,7 +4431,8 @@
           "appointmentUrl": "https://freshtrak.com/register/event/475600/",
           "sourceId": "feeding-america",
           "sourceRecordId": "1119",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://bacm.org/"
         },
         {
           "id": "feeding-america:1120",
@@ -4440,7 +4504,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1120",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1433",
@@ -4506,7 +4571,8 @@
           "appointmentUrl": "https://freshtrak.com/register/event/475619/",
           "sourceId": "feeding-america",
           "sourceRecordId": "1433",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.good-neighbors.org/"
         },
         {
           "id": "feeding-america:1460",
@@ -4558,7 +4624,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1460",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.firstbaptistakron.org/"
         },
         {
           "id": "feeding-america:1475",
@@ -4603,7 +4670,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1475",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.hudsoncsa.org/"
         },
         {
           "id": "feeding-america:1501",
@@ -4725,7 +4793,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1501",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.salvationarmyusa.org/oh/barberton/"
         },
         {
           "id": "feeding-america:1502",
@@ -4763,7 +4832,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1502",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.salvationarmyusa.org/oh/barberton/"
         },
         {
           "id": "feeding-america:1503",
@@ -4829,7 +4899,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1503",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1757",
@@ -4881,7 +4952,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1757",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:1852",
@@ -4933,7 +5005,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "1852",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:2424",
@@ -5006,7 +5079,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "2424",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:2444",
@@ -5128,7 +5202,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "2444",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://ourcommunityhungercenter.org/"
         },
         {
           "id": "feeding-america:2517",
@@ -5187,7 +5262,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "2517",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://northfieldbaptist.org/resources/food-pantry"
         },
         {
           "id": "feeding-america:3276",
@@ -5225,7 +5301,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "3276",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:3502",
@@ -5319,7 +5396,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "3502",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:3700",
@@ -5364,7 +5442,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "3700",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.dlmakron.org/"
         },
         {
           "id": "feeding-america:401",
@@ -5416,7 +5495,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "401",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:4230",
@@ -5461,7 +5541,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "4230",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://heart4thecity.org/"
         },
         {
           "id": "feeding-america:4238",
@@ -5520,7 +5601,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "4238",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:426",
@@ -5621,7 +5703,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "426",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:433",
@@ -5659,7 +5742,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "433",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:493",
@@ -5725,7 +5809,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "493",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:494",
@@ -5791,7 +5876,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "494",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:503",
@@ -5850,7 +5936,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "503",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://sarahshouseakron1.org/"
         },
         {
           "id": "feeding-america:5095",
@@ -5902,7 +5989,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "5095",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.goodsamaritanhungercenter.org/"
         },
         {
           "id": "feeding-america:519",
@@ -5954,7 +6042,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "519",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:520",
@@ -6027,7 +6116,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "520",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://heart4thecity.org/"
         },
         {
           "id": "feeding-america:5253",
@@ -6079,7 +6169,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "5253",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.spanministries.org/"
         },
         {
           "id": "feeding-america:530",
@@ -6131,7 +6222,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "530",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:531",
@@ -6204,7 +6296,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "531",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:5455",
@@ -6256,7 +6349,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "5455",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.goodsamaritanhungercenter.org/"
         },
         {
           "id": "feeding-america:5507",
@@ -6343,7 +6437,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "5507",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://copleyoutreach.org/"
         },
         {
           "id": "feeding-america:5595",
@@ -6395,7 +6490,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "5595",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://greengoodneighbors.org/"
         },
         {
           "id": "feeding-america:585",
@@ -6440,7 +6536,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "585",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:594",
@@ -6619,7 +6716,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "594",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://teacenter.org/"
         },
         {
           "id": "feeding-america:596",
@@ -6671,7 +6769,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "596",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:597",
@@ -6716,7 +6815,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "597",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:605",
@@ -6768,7 +6868,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "605",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6111",
@@ -6813,7 +6914,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6111",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:612",
@@ -6907,7 +7009,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "612",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6123",
@@ -6945,7 +7048,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6123",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6179",
@@ -6990,7 +7094,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6179",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:622",
@@ -7035,7 +7140,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "622",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6237",
@@ -7080,7 +7186,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6237",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6246",
@@ -7132,7 +7239,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6246",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6261",
@@ -7184,7 +7292,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6261",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:627",
@@ -7278,7 +7387,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "627",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://cfgoodneighbors.org/"
         },
         {
           "id": "feeding-america:629",
@@ -7316,7 +7426,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "629",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:630",
@@ -7377,7 +7488,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "630",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.openm.org/food"
         },
         {
           "id": "feeding-america:631",
@@ -7443,7 +7555,8 @@
           "appointmentUrl": "https://freshtrak.com/register/event/475344/",
           "sourceId": "feeding-america",
           "sourceRecordId": "631",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.openm.org/food"
         },
         {
           "id": "feeding-america:6330",
@@ -7495,7 +7608,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6330",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://asiaohio.org/"
         },
         {
           "id": "feeding-america:6529",
@@ -7547,7 +7661,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6529",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6548",
@@ -7620,7 +7735,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6548",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6864",
@@ -7672,7 +7788,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6864",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6893",
@@ -7717,7 +7834,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6893",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:6964",
@@ -7762,7 +7880,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "6964",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:7067",
@@ -7807,7 +7926,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "7067",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8002",
@@ -7873,7 +7993,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8002",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8105",
@@ -7918,7 +8039,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8105",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.theremedynation.org/"
         },
         {
           "id": "feeding-america:8204",
@@ -7963,7 +8085,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8204",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8250",
@@ -8008,7 +8131,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8250",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:835",
@@ -8060,7 +8184,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "835",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:836",
@@ -8098,7 +8223,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "836",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:843",
@@ -8248,7 +8374,8 @@
           "appointmentUrl": "https://freshtrak.com/register/event/475380/",
           "sourceId": "feeding-america",
           "sourceRecordId": "843",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.salvationarmyusa.org/oh/akron/"
         },
         {
           "id": "feeding-america:846",
@@ -8293,7 +8420,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "846",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.salvationarmyusa.org/oh/akron/"
         },
         {
           "id": "feeding-america:847",
@@ -8387,7 +8515,8 @@
           "appointmentUrl": "https://freshtrak.com/register/event/465560/",
           "sourceId": "feeding-america",
           "sourceRecordId": "847",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:850",
@@ -8432,7 +8561,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "850",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:851",
@@ -8477,7 +8607,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "851",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8552",
@@ -8522,7 +8653,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8552",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8560",
@@ -8567,7 +8699,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8560",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8599",
@@ -8605,7 +8738,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8599",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8678",
@@ -8650,7 +8784,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8678",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:882",
@@ -8702,7 +8837,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "882",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:8977",
@@ -8747,7 +8883,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "8977",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9021",
@@ -8862,7 +8999,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9021",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.akroncantonfoodbank.org/foodbank-food-pantries"
         },
         {
           "id": "feeding-america:9207",
@@ -8921,7 +9059,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9207",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9319",
@@ -8987,7 +9126,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9319",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9338",
@@ -9053,7 +9193,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9338",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9341",
@@ -9119,7 +9260,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9341",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9354",
@@ -9178,7 +9320,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9354",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9655",
@@ -9216,7 +9359,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9655",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": null
         },
         {
           "id": "feeding-america:9917",
@@ -9254,7 +9398,8 @@
           "appointmentUrl": null,
           "sourceId": "feeding-america",
           "sourceRecordId": "9917",
-          "lastSyncedAt": "2026-12-17T21:03:37.749Z"
+          "lastSyncedAt": "2026-12-17T21:03:37.749Z",
+          "websiteUrl": "https://www.akroncantonfoodbank.org/find-help"
         }
       ]
     }

@@ -160,6 +160,16 @@ export function validateFoodSourceBatch(
         recordErrors.push(`${label} has an appointment link that is not a URL.`);
       }
     }
+    if (record.websiteUrl !== null && record.websiteUrl !== undefined) {
+      try {
+        const url = new URL(record.websiteUrl);
+        if (url.protocol !== "https:" && url.protocol !== "http:") {
+          recordErrors.push(`${label} has a website link that is not http(s).`);
+        }
+      } catch {
+        recordErrors.push(`${label} has a website link that is not a URL.`);
+      }
+    }
     record.requirements.zipCodes.forEach((zip) => {
       if (!ZIP_PATTERN.test(zip.trim())) {
         recordErrors.push(`${label} has a ZIP code that is not 5 digits.`);
@@ -180,6 +190,7 @@ export function validateFoodSourceBatch(
       phone: blankToNull(record.phone),
       address: sanitizeAddress(record.address),
       requirements: sanitizeRequirements(record.requirements),
+      websiteUrl: record.websiteUrl ?? null,
       schedule: record.schedule.map((window) => ({
         ...window,
         label: blankToNull(window.label),

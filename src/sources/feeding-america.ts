@@ -1,6 +1,7 @@
 import { STARK_COUNTY_ID, SUMMIT_COUNTY_ID } from "../config/counties";
 import type { SourceAdapter, SyncContext } from "./adapter";
 import { parseFreshTrakPayloads } from "./freshtrak";
+import { withPantryWebsite } from "./pantry-websites";
 import { PUBLIC_FETCH_HEADERS } from "./public-fetch";
 import type { FoodSource } from "../types/food-source";
 
@@ -58,10 +59,11 @@ export const feedingAmericaAdapter: SourceAdapter & { fetchNotes: string[] } = {
   async fetch(context: SyncContext): Promise<readonly FoodSource[]> {
     const payloads = await loadFreshTrakPayloads(context);
     const parsed = parseFreshTrakPayloads(payloads, context.county, context.syncedAt);
+    const records = parsed.records.map((record) => withPantryWebsite(record));
     feedingAmericaAdapter.fetchNotes.push(
-      `${context.county.name} County: stored ${parsed.records.length} pantry records from the Akron-Canton Regional Foodbank finder. Skipped ${parsed.skippedOutsideCounty} pantries outside the county outline and ${parsed.skippedMeals} meal events.`,
+      `${context.county.name} County: stored ${records.length} pantry records from the Akron-Canton Regional Foodbank finder. Skipped ${parsed.skippedOutsideCounty} pantries outside the county outline and ${parsed.skippedMeals} meal events.`,
     );
-    return parsed.records;
+    return records;
   },
 };
 

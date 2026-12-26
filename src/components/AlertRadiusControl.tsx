@@ -14,7 +14,7 @@ export interface AlertRadiusControlProps {
 /** Integer radius from 1 to 20 miles. The default of 5 is the initial value the app passes in. */
 export function AlertRadiusControl({ miles, onChange }: AlertRadiusControlProps) {
   return (
-    <label>
+    <label className="alert-radius">
       Alert radius
       <input
         type="range"

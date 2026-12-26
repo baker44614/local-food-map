@@ -19,6 +19,7 @@ function source(): FoodSource {
     schedule: [],
     requirements: unknownRequirements(),
     appointmentUrl: null,
+    websiteUrl: null,
     sourceId: "feeding-america",
     sourceRecordId: "site-1",
     lastSyncedAt: "2026-12-17T00:00:00.000Z",
@@ -35,6 +36,20 @@ describe("private issue report form", () => {
     assert.equal(html.includes("Select an issue type"), false);
     assert.equal(html.includes("star"), false);
     assert.equal(/rating|review/i.test(html), false);
+  });
+
+  it("shows a website link when the pantry has a verified site and stays honest about missing requirements", () => {
+    const html = renderToStaticMarkup(
+      <PantryDetailCard
+        source={{ ...source(), websiteUrl: "https://www.theremedynation.org/" }}
+        onClose={() => undefined}
+      />,
+    );
+    assert.match(html, /href="https:\/\/www\.theremedynation\.org\/"/);
+    assert.match(html, /rel="noopener noreferrer"/);
+    assert.match(html, />Website</);
+    assert.match(html, /No requirements were published by the source/);
+    assert.match(html, /Check the pantry website for current requirements and details/);
   });
 
   it("explains that the report is private and marks contact as optional", () => {

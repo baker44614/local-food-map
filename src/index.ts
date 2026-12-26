@@ -45,6 +45,7 @@ export {
   type MappedFoodSourceKind,
   type PostalAddress,
 } from "./types/food-source";
+export { VERIFIED_PANTRY_WEBSITES, withPantryWebsite } from "./sources/pantry-websites";
 export {
   AUTHORITY_ROUTES,
   ISSUE_CATEGORIES,

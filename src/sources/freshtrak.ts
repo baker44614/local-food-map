@@ -273,6 +273,7 @@ export function parseFreshTrakPayloads(
       schedule: scheduleFor(details, exceptionNote, stops),
       requirements: requirementsFromPublishedNotes(details, exceptionNote),
       appointmentUrl: bookingUrl(stops),
+      websiteUrl: null,
       sourceId: "feeding-america",
       sourceRecordId,
       lastSyncedAt: syncedAt,
